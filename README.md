@@ -1,8 +1,6 @@
-# Hi, I'm Antonio Saco 👋
+![antonillos · Antonio Saco — Developer tooling · AI agents · Rust & Java](./antonillos.svg)
 
-Developer tooling · AI agents · Rust & Java
-
-## Featured projects
+![Featured projects — ls ~/projects](./projects.svg)
 
 | | Project | Description |
 | :---: | :--- | :--- |
@@ -15,6 +13,6 @@ Developer tooling · AI agents · Rust & Java
 | <img src="https://raw.githubusercontent.com/antonillos/cargo-mcp/759ae59f6d8912cb6cad6f295dba3100117ddaad/logo.svg" width="32" alt="" align="absmiddle"> | **[cargo-mcp](https://github.com/antonillos/cargo-mcp)** | Rust build and test diagnostics |
 | <img src="https://raw.githubusercontent.com/antonillos/api2mcp/b0cec06f0f25282e15d8ee4a7445170f5a12d278/api2mcp-icon.png" width="36" alt="" align="absmiddle"> | **[api2mcp](https://github.com/antonillos/api2mcp)** | REST APIs as MCP tools |
 
-## Tech stack
+![Tech stack — cat ~/.stack](./stack.svg)
 
 `Rust` `Java` `Maven` `Docker` `PostgreSQL` `MongoDB` `MCP` `Codex` `OpenCode`

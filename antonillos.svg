@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 172" width="800" height="172" role="img" aria-labelledby="title">
+  <title id="title">antonillos — Antonio Saco</title>
+  <style>
+    text { font-family: "DejaVu Sans Mono", "Liberation Mono", monospace; }
+    .start { stop-color: #00796f } .mid { stop-color: #2164ba } .end { stop-color: #7341c8 }
+    .label { fill: #242f41 } .accent { fill: #00796f }
+    @media (prefers-color-scheme: dark) {
+      .start { stop-color: #48e6be } .mid { stop-color: #75bfff } .end { stop-color: #c29aff }
+      .label { fill: #dce5ef } .accent { fill: #48e6be }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .cursor { animation: blink 1.2s steps(1) infinite }
+    }
+    @keyframes blink { 50% { opacity: 0 } }
+  </style>
+  <defs>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" x2="800">
+      <stop class="start"/><stop class="mid" offset=".5"/><stop class="end" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g xml:space="preserve" font-size="24" font-weight="bold" fill="url(#ink)">
+    <text x="4" y="22" textLength="792" lengthAdjust="spacingAndGlyphs">               _                  _  _  _              </text>
+    <text x="4" y="45" textLength="792" lengthAdjust="spacingAndGlyphs">  __ _  _ __  | |_   ___   _ __  (_)| || |  ___   ___  </text>
+    <text x="4" y="68" textLength="792" lengthAdjust="spacingAndGlyphs"> / _` || '_ \ | __| / _ \ | '_ \ | || || | / _ \ / __| </text>
+    <text x="4" y="91" textLength="792" lengthAdjust="spacingAndGlyphs">| (_| || | | || |_ | (_) || | | || || || || (_) |\__ \ </text>
+    <text x="4" y="114" textLength="792" lengthAdjust="spacingAndGlyphs"> \__,_||_| |_| \__| \___/ |_| |_||_||_||_| \___/ |___/ </text>
+  </g>
+  <text x="6" y="156" font-size="19" class="label"><tspan class="accent" font-weight="bold">❯ </tspan>Developer tooling · AI agents · Rust &amp; Java</text>
+  <rect x="506" y="141" width="10" height="18" class="accent cursor"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 42" width="800" height="42" role="img" aria-labelledby="title">
+  <title id="title">cat ~/.stack</title>
+  <style>
+    text { font-family: "DejaVu Sans Mono", "Liberation Mono", monospace; }
+    .start { stop-color: #00796f } .mid { stop-color: #2164ba } .end { stop-color: #7341c8 }
+    .label { fill: #242f41 } .accent { fill: #00796f }
+    @media (prefers-color-scheme: dark) {
+      .start { stop-color: #48e6be } .mid { stop-color: #75bfff } .end { stop-color: #c29aff }
+      .label { fill: #dce5ef } .accent { fill: #48e6be }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .cursor { animation: blink 1.2s steps(1) infinite }
+    }
+    @keyframes blink { 50% { opacity: 0 } }
+  </style>
+  <defs>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" x2="800">
+      <stop class="start"/><stop class="mid" offset=".5"/><stop class="end" offset="1"/>
+    </linearGradient>
+  </defs>
+  <text x="4" y="28" font-size="22" font-weight="bold" class="label"><tspan class="accent">❯ </tspan>cat ~/.stack</text>
+  <path d="M212 21 H796" stroke="url(#ink)" stroke-width="2" opacity=".8"/>
+  <circle cx="796" cy="21" r="3" fill="url(#ink)"/>
+</svg>

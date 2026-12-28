@@ -1,4 +1,4 @@
-![antonillos · Antonio Saco — Developer tooling · AI agents · Rust & Java](./antonillos.svg)
+![antonillos · Antonio Saco — Developer tooling · AI agents · Rust & Java](https://raw.githubusercontent.com/antonillos/antonillos/f17734e44343af6517f366b35acecfbc5c6643d1/antonillos.svg)
 
 ![Featured projects — ls ~/projects](./projects.svg)
 

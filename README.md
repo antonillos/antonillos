@@ -1,6 +1,6 @@
 # Hi, I'm Antonio Saco 👋
 
-📍 Madrid, Spain · Developer tooling · AI agents · Rust & Java
+Developer tooling · AI agents · Rust & Java
 
 ## Featured projects
 

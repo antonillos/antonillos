@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="24" viewBox="0 0 160 24" role="img" aria-label="makevn waiting indicator">
+  <style>
+    @keyframes breathe { 0%{fill:#485470}1.6667%{fill:#485470}3.3333%{fill:#47536f}5%{fill:#46526d}6.6667%{fill:#45506b}8.3333%{fill:#434e68}10%{fill:#414c65}11.6667%{fill:#3f4962}13.3333%{fill:#3c465e}15%{fill:#39435a}16.6667%{fill:#364055}18.3333%{fill:#333c50}20%{fill:#30384c}21.6667%{fill:#2d3547}23.3333%{fill:#2a3142}25%{fill:#262d3c}26.6667%{fill:#232937}28.3333%{fill:#202632}30%{fill:#1d222e}31.6667%{fill:#1a1e29}33.3333%{fill:#171b24}35%{fill:#141820}36.6667%{fill:#11151c}38.3333%{fill:#0f1219}40%{fill:#0d1016}41.6667%{fill:#0b0e13}43.3333%{fill:#0a0c11}45%{fill:#090b0f}46.6667%{fill:#080a0e}48.3333%{fill:#080a0e}50%{fill:#080a0e}51.6667%{fill:#080a0e}53.3333%{fill:#090b0f}55%{fill:#0a0c11}56.6667%{fill:#0b0e13}58.3333%{fill:#0d1016}60%{fill:#0f1219}61.6667%{fill:#11151c}63.3333%{fill:#141820}65%{fill:#171b24}66.6667%{fill:#1a1e29}68.3333%{fill:#1d222e}70%{fill:#202632}71.6667%{fill:#232937}73.3333%{fill:#262d3c}75%{fill:#2a3142}76.6667%{fill:#2d3547}78.3333%{fill:#30384c}80%{fill:#333c50}81.6667%{fill:#364055}83.3333%{fill:#39435a}85%{fill:#3c465e}86.6667%{fill:#3f4962}88.3333%{fill:#414c65}90%{fill:#434e68}91.6667%{fill:#45506b}93.3333%{fill:#46526d}95%{fill:#47536f}96.6667%{fill:#485470}98.3333%{fill:#485470}100%{fill:#485470} }
+    @keyframes scan0{0%{fill:#d6ecff}4.41176%{fill:#7dd3fc}7.35294%{fill:#60a5fa}11.76471%{fill:#3b82f6}14.70588%{fill:transparent}76.47059%{fill:#d6ecff}79.41176%{fill:#7dd3fc}83.82353%{fill:#60a5fa}86.76471%{fill:#3b82f6}91.17647%{fill:transparent}100%{fill:#d6ecff}}
+    @keyframes scan1{0%{fill:transparent}4.41176%{fill:#d6ecff}7.35294%{fill:#7dd3fc}11.76471%{fill:#60a5fa}14.70588%{fill:#3b82f6}19.11765%{fill:transparent}72.05882%{fill:#d6ecff}76.47059%{fill:#7dd3fc}79.41176%{fill:#60a5fa}83.82353%{fill:#3b82f6}86.76471%{fill:transparent}100%{fill:transparent}}
+    @keyframes scan2{0%{fill:transparent}7.35294%{fill:#d6ecff}11.76471%{fill:#7dd3fc}14.70588%{fill:#60a5fa}19.11765%{fill:#3b82f6}22.05882%{fill:transparent}69.11765%{fill:#d6ecff}72.05882%{fill:#7dd3fc}76.47059%{fill:#60a5fa}79.41176%{fill:#3b82f6}83.82353%{fill:transparent}100%{fill:transparent}}
+    @keyframes scan3{0%{fill:transparent}11.76471%{fill:#d6ecff}14.70588%{fill:#7dd3fc}19.11765%{fill:#60a5fa}22.05882%{fill:#3b82f6}26.47059%{fill:transparent}64.70588%{fill:#d6ecff}69.11765%{fill:#7dd3fc}72.05882%{fill:#60a5fa}76.47059%{fill:#3b82f6}79.41176%{fill:transparent}100%{fill:transparent}}
+    @keyframes scan4{0%{fill:transparent}14.70588%{fill:#d6ecff}19.11765%{fill:#7dd3fc}22.05882%{fill:#60a5fa}26.47059%{fill:#3b82f6}29.41176%{fill:transparent}61.76471%{fill:#d6ecff}64.70588%{fill:#7dd3fc}69.11765%{fill:#60a5fa}72.05882%{fill:#3b82f6}76.47059%{fill:transparent}100%{fill:transparent}}
+    @keyframes scan5{0%{fill:transparent}19.11765%{fill:#d6ecff}22.05882%{fill:#7dd3fc}26.47059%{fill:#60a5fa}29.41176%{fill:#3b82f6}33.82353%{fill:transparent}57.35294%{fill:#d6ecff}61.76471%{fill:#7dd3fc}64.70588%{fill:#60a5fa}69.11765%{fill:#3b82f6}72.05882%{fill:transparent}100%{fill:transparent}}
+    @keyframes scan6{0%{fill:transparent}22.05882%{fill:#d6ecff}26.47059%{fill:#7dd3fc}29.41176%{fill:#60a5fa}33.82353%{fill:#3b82f6}36.76471%{fill:transparent}54.41176%{fill:#d6ecff}57.35294%{fill:#7dd3fc}61.76471%{fill:#60a5fa}64.70588%{fill:#3b82f6}69.11765%{fill:transparent}100%{fill:transparent}}
+    @keyframes scan7{0%{fill:transparent}26.47059%{fill:#d6ecff}29.41176%{fill:#7dd3fc}33.82353%{fill:#60a5fa}36.76471%{fill:#3b82f6}41.17647%{fill:transparent}50%{fill:#d6ecff}54.41176%{fill:#7dd3fc}57.35294%{fill:#60a5fa}61.76471%{fill:#3b82f6}64.70588%{fill:transparent}100%{fill:transparent}}
+    @media (prefers-reduced-motion: no-preference) {
+      .dots { animation: breathe 1980ms steps(1,end) infinite }
+      .s0 { animation: scan0 2244ms steps(1,end) infinite }
+      .s1 { animation: scan1 2244ms steps(1,end) infinite }
+      .s2 { animation: scan2 2244ms steps(1,end) infinite }
+      .s3 { animation: scan3 2244ms steps(1,end) infinite }
+      .s4 { animation: scan4 2244ms steps(1,end) infinite }
+      .s5 { animation: scan5 2244ms steps(1,end) infinite }
+      .s6 { animation: scan6 2244ms steps(1,end) infinite }
+      .s7 { animation: scan7 2244ms steps(1,end) infinite }
+    }
+  </style>
+    <g class="dots" fill="#485470">
+      <circle cx="10" cy="12" r="2"/>
+      <circle cx="30" cy="12" r="2"/>
+      <circle cx="50" cy="12" r="2"/>
+      <circle cx="70" cy="12" r="2"/>
+      <circle cx="90" cy="12" r="2"/>
+      <circle cx="110" cy="12" r="2"/>
+      <circle cx="130" cy="12" r="2"/>
+      <circle cx="150" cy="12" r="2"/>
+    </g>
+    <rect class="s0" x="3" y="5" width="14" height="14" fill="transparent"/>
+    <rect class="s1" x="23" y="5" width="14" height="14" fill="transparent"/>
+    <rect class="s2" x="43" y="5" width="14" height="14" fill="#3b82f6"/>
+    <rect class="s3" x="63" y="5" width="14" height="14" fill="#60a5fa"/>
+    <rect class="s4" x="83" y="5" width="14" height="14" fill="#7dd3fc"/>
+    <rect class="s5" x="103" y="5" width="14" height="14" fill="#d6ecff"/>
+    <rect class="s6" x="123" y="5" width="14" height="14" fill="transparent"/>
+    <rect class="s7" x="143" y="5" width="14" height="14" fill="transparent"/>
+</svg>
